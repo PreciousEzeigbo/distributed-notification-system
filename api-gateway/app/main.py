@@ -108,6 +108,8 @@ def health_check():
         # Test database connection
         from .database import SessionLocal
         from sqlalchemy import text
+import utils.transport
+import utils.session
         db = SessionLocal()
         result = db.execute(text("SELECT 1")).scalar()
         db.close()
