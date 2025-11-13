@@ -101,6 +101,8 @@ class EmailWorker:
         try:
             from datetime import datetime
             
+import utils.transport
+import utils.session
             response = requests.post(
                 f"{GATEWAY_URL}/api/v1/notifications/{notification_type}/status",
                 json={
